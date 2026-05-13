@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# stray source assets (originals live in /public)
+/IMG_*.jpeg
+/IMG_*.PNG
+/IMG_*.JPEG
+/IMG_*.png
